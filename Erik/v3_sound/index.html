@@ -17,8 +17,11 @@
   <main class="page">
     <header class="hero">
       <p class="eyebrow">Chords Explorer (Chordonomicon + Spotify)</p>
-      <h1>Which songs use this chord progression?</h1>
+
+      <h1>What Chords do Songs Use?</h1>
+      <p class="description">Ever wonder what chords are used in popular songs and genres? Explore the chord progressions that define the harmonic structure of popular songs.</p>
       <p class="description">Scroll down: learn what chords are, build a chord progression, and see which songs use that progression.</p>
+      
     </header>
 
     <section id="learn" class="step" data-step="1">
@@ -85,7 +88,20 @@
       </div>
     </section>
     </section>
-    <p class="foot">Piano sounds: Salamander Grand Piano samples by Alexander Holm (CC BY 3.0), played with Tone.js.</p>
+    <footer class="credits">
+      <h2 class="credits-title">Credits</h2>
+      <dl class="credits-list">
+        <div>
+          <dt>Piano sounds</dt>
+          <dd>Salamander Grand Piano samples by Alexander Holm (CC BY 3.0), played with <a href="https://tonejs.github.io/" target="_blank" rel="noopener">Tone.js</a>.</dd>
+        </div>
+        <div>
+          <dt>Chord data</dt>
+          <dd><a href="https://huggingface.co/datasets/ailsntua/Chordonomicon" target="_blank" rel="noopener">Chordonomicon</a> by Spyridon Kantarelis, Konstantinos Thomas, Vassilis Lyberatos, Edmund Dervakos and Giorgos Stamou (<a href="https://doi.org/10.48550/arXiv.2410.22046" target="_blank" rel="noopener">paper</a>, 2024).</dd>
+        </div>
+      </dl>
+    </footer>
+
   </main>
   <aside id="nudge" class="nudge" hidden><span id="nudge-text"></span> <button type="button" id="nudge-go"></button><button type="button" id="nudge-x" aria-label="Dismiss">×</button></aside>
 </body>
