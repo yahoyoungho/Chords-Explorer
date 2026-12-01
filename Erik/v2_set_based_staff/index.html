@@ -41,7 +41,7 @@
 
     <section id="build" class="step" data-step="2">
       <h2><span class="num">2</span> Build your chord progression filter</h2>
-      <p class="description">Click a note on the staff, choose ♭, ♮ or ♯, major or minor, and its full chord is drawn on the progression staff above (up to 4, in order). After selecting a chord, you may optionally select its specific chord variant from the dropdown toggle at the bottom. The default is set to "(any variant)". (Complex chord variants will not update the chord representation.) Lastly, the percentages under each note shows how often that note/chord appears next in songs' chord progressions.</p>
+      <p class="description">Click a note on the staff, choose ♭, ♮ or ♯, major or minor, and its full chord is drawn on the progression staff above (up to 4, in order). After selecting a chord, you may optionally select its specific chord variant from the dropdown toggle at the bottom. A "variant" is a more specific version of your chosen chord, like C7 or Csus4 instead of just C major. The default is set to "(any variant)". (Complex chord variants will not update the chord representation.) Lastly, the percentages under each note shows how often that note/chord appears next in songs' chord progressions.</p>
     <section id="build_staff" class="card">
       <svg id="staff" width="100%" viewBox="0 0 1040 290"></svg>
       <button id="undo" type="button">Undo</button> <button id="reset" type="button">Reset</button>
@@ -51,6 +51,10 @@
 
     <section id="explore" class="step step-follow" data-step="3">
       <h2><span class="num">3</span> See which songs use it</h2>
+      <p class="description">
+        Each dot is one song, placed by release date, sized by Spotify popularity
+        and colored by main genre; vertical position is random. Songs with no release date or from before 1950 are left out. The year axis tightens to the songs on the chart. The most popular song in each genre is outlined and labeled; selecting a genre outlines and labels its top 5.
+      </p>
     <section class="card chart-wrap">
       <div id="summary" class="summary">Loading songs…</div>
       <div class="search">
@@ -72,12 +76,6 @@
       </div>
     </section>
     </section>
-    <p class="foot">
-      Data is read straight from <code>Erik/chordonomicon_transformed.csv.gz</code> in the Chords-Explorer folder (decompressed in your browser).
-      Seventh, slash, suspended and other extended chords count as their plain major or minor chord; sharps and flats are the same chord (F♯ = G♭); and
-      repeated chords in a row count once, so G–D means G followed directly by D. Each dot is one song, placed by release date, sized by Spotify popularity
-      and colored by main genre; vertical position is random. Songs with no release date or from before 1950 are left out. The year axis tightens to the songs on the chart. The most popular song in each genre is outlined and labeled; selecting a genre outlines and labels its top 5.
-    </p>
   </main>
   <aside id="nudge" class="nudge" hidden><span id="nudge-text"></span> <button type="button" id="nudge-go"></button><button type="button" id="nudge-x" aria-label="Dismiss">×</button></aside>
 </body>
